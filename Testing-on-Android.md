@@ -1,4 +1,4 @@
-In #602 I put together a way to build and run ipwb on Android. This wiki page serves as documentation on how to replicate that for future reference.
+In [#602](https://github.com/oduwsdl/ipwb/issues/602) I put together a way to build and run ipwb on Android. This wiki page serves as documentation on how to replicate that for future reference.
 
 Using Termux:
 
