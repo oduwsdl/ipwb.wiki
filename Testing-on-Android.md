@@ -10,4 +10,4 @@ Using Termux:
 
 This was a bit easier to replicate once setting up my `authorized_keys` and sshing into an Android device instead of using an on-screen keyboard.
 
-Not that sshd in Termux uses port 8022 by default, so `ssh -p 8022 (ip)` from desktop after running `sshd` in Termux.
+Note that sshd in Termux uses port 8022 by default, so `ssh -p 8022 (ip)` from desktop after running `sshd` in Termux.
